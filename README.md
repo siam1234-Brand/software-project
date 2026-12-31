@@ -27,7 +27,7 @@ This is the software engineering side of a delivery management system for admins
 - Cost and effort estimation with COCOMO
 - 14 test cases: 12 passed and 2 failed (creating a shipment and adding routes)
 
-The C# application is in [Delivery-Management-System_cSharp-Project](https://github.com/siam1234-Brand/Delivery-Management-System_cSharp-Project).
+The C# application is in [delivery-management-system](https://github.com/siam1234-Brand/delivery-management-system).
 
 ## Team
 
